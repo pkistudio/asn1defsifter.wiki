@@ -2,13 +2,15 @@
 
 ASN.1 Definition Sifter is a browser-first TypeScript library and viewer that ranks ASN.1 definition candidates for DER/TLV fragments. It compares parsed ASN.1 nodes with a schema corpus and returns candidate type names with scores, confidence labels, evidence, diagnostics, ambiguity notes, and matched TLV/schema paths.
 
+![ASN.1 Definition Sifter screenshot](images/asn1defsifter.jpg)
+
 The package is published as:
 
 ```sh
 npm install @pkistudio/asn1defsifter
 ```
 
-Current package version: `0.1.0`
+Current package version: `0.1.1`
 
 Hosted viewer: https://pkistudio.github.io/asn1defsifter/
 
