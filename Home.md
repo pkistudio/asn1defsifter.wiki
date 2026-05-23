@@ -10,7 +10,7 @@ The package is published as:
 npm install @pkistudio/asn1defsifter
 ```
 
-Current package version: `0.1.2`
+Current package version: `0.1.3`
 
 ## What to Read First
 
