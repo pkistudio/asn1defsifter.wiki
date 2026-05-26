@@ -9,7 +9,7 @@ Key files:
 - `src/core.ts`: public core API barrel.
 - `src/core/`: UI-independent TLV feature extraction, schema corpus handling, candidate matching, scoring, diagnostics, and annotated tree types.
 - `src/adapters/`: PkiStudioJS and ASN.1 Instance Builder adapters.
-- `src/corpus/pki-components.ts`: built-in PKI component definitions.
+- `src/corpus/pki-components.ts`: built-in PKI component corpus wrapper around the shared `pkiComponentDefinition` from `@pkistudio/asn1instancebuilder`.
 - `src/profiles/`: PKI profile and report helpers.
 - `src/report/agent-report.ts`: JSON-friendly candidate report generation.
 - `src/app.ts`: standalone browser viewer and embedded PkiStudioJS integration.
@@ -94,3 +94,5 @@ npm view @pkistudio/asn1defsifter@<version> version dist-tags dist.tarball --jso
 ```
 
 The npm package should remain browser-first and host-neutral. Do not introduce Node-only runtime dependencies into browser-shipped code.
+
+For the built-in PKI baseline, prefer the shared `pkiComponentDefinition` from `@pkistudio/asn1instancebuilder` instead of duplicating ASN.1 definition text in this repository.

@@ -6,6 +6,8 @@ ASN.1 Definition Sifter includes a focused PKI component corpus for common certi
 
 Use `createPkiComponentCorpus()` for the built-in corpus.
 
+In `0.1.5` and later, the corpus is built from the shared `pkiComponentDefinition` exported by `@pkistudio/asn1instancebuilder`. This keeps the common PkiStudio PKI baseline in one upstream package while preserving ASN.1 Definition Sifter's existing `createPkiComponentCorpus()` and `pkiComponentDefinition` exports.
+
 Important included structures include:
 
 - `AlgorithmIdentifier`.

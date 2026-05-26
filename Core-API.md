@@ -67,7 +67,7 @@ Important options include:
 
 ## PKI Helpers
 
-Use `createPkiComponentCorpus()` for the built-in PKI-oriented schema corpus.
+Use `createPkiComponentCorpus()` for the built-in PKI-oriented schema corpus. The helper parses the shared `pkiComponentDefinition` supplied by `@pkistudio/asn1instancebuilder`, while keeping the ASN.1 Definition Sifter API stable for callers.
 
 Use `getPkiProfileTypeNames()` to select profiles:
 

@@ -50,6 +50,8 @@ The report layer wraps core operations into JSON-friendly shapes for apps and ag
 
 The built-in PKI corpus lives under `src/corpus/` and `src/profiles/`.
 
+Starting with `0.1.5`, `src/corpus/pki-components.ts` consumes the shared `pkiComponentDefinition` exported by `@pkistudio/asn1instancebuilder` instead of maintaining a duplicate inline `PkiComponents` ASN.1 definition. ASN.1 Definition Sifter still exposes `pkiComponentDefinition` and `createPkiComponentCorpus()` from its own API surface for compatibility.
+
 It is intentionally focused on common PKI fragments rather than every ASN.1 definition in the world.
 
 ## Browser App

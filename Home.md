@@ -10,14 +10,14 @@ The package is published as:
 npm install @pkistudio/asn1defsifter
 ```
 
-Current package version: `0.1.4`
+Current package version: `0.1.5`
 
 ## What to Read First
 
 - [[Getting Started|Getting-Started]]: install the package, run a first candidate lookup, and open the browser viewer.
 - [[Core API|Core-API]]: use parsing, feature extraction, candidate matching, schema corpus helpers, PKI helpers, and report APIs.
 - [[Candidate Reports|Candidate-Reports]]: understand report roots, summaries, subtree reports, document hypotheses, annotated trees, diagnostics, and ambiguity output.
-- [[PKI Matching|PKI-Matching]]: understand the built-in PKI component corpus and extra filtering for RSA public keys and integer-pair signatures.
+- [[PKI Matching|PKI-Matching]]: understand the built-in PKI component corpus, its shared ASN.1 Instance Builder source definition, and extra filtering for RSA public keys and integer-pair signatures.
 - [[Browser App|Browser-App]]: use the hosted/local viewer, embedded PkiStudioJS input, candidate tree, selected details, and API log.
 - [[Embedding|Embedding]]: mount the standalone viewer in a browser page or Webview host.
 - [[Architecture|Architecture]]: understand how this package fits between PkiStudioJS and ASN.1 Instance Builder.
