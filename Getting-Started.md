@@ -67,6 +67,8 @@ https://pkistudio.github.io/asn1defsifter/
 
 Use the embedded PkiStudioJS viewer's `Load` menu to load DER, BER, PEM, HEX, or clipboard input. ASN.1 Definition Sifter watches the viewer document and refreshes candidates when the document changes.
 
+Use the viewer's `Corpora` menu to add, edit, remove, save, load, or revert the ASN.1 definition corpora used for candidate matching. The built-in `PkiComponents` corpus is active by default, and custom corpus names appear in candidate results.
+
 ## What Results Mean
 
 Candidate results include:

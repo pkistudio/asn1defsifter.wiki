@@ -44,6 +44,26 @@ Supported viewer workflows include:
 
 When the viewer closes, the candidate tree and selected details are cleared.
 
+## Managing Corpora
+
+Use the top-level `Corpora` menu to manage the ASN.1 definition corpora used by candidate resolution in the viewer session.
+
+The built-in `PkiComponents` corpus is active by default. The corpus manager supports:
+
+- adding ASN.1 definition corpora from a local file,
+- adding ASN.1 definition corpora from clipboard text,
+- editing any corpus, including the built-in corpus,
+- removing corpora from the active list,
+- reverting to the initial built-in `PkiComponents` corpus,
+- saving the active corpus list as JSON,
+- loading a previously saved corpus list from JSON.
+
+Corpus names must be unique. The managed corpus name is used as the corpus/module name shown in candidate results, selected-candidate JSON, and API log entries.
+
+`Save` opens a save dialog with `corpora.json` as the default filename when the browser supports the File System Access API. Browsers without that API fall back to downloading `corpora.json`. `Load` validates the JSON shape, duplicate names, non-empty ASN.1 sources, and ASN.1 parser compatibility before replacing the active corpus list.
+
+When input is already loaded, adding, editing, removing, reverting, or loading corpora refreshes the candidate report automatically.
+
 ## Candidate Tree
 
 The candidate tree shows root and subtree candidate reports. Items expose:
